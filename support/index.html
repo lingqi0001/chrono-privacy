@@ -623,14 +623,14 @@
     <section class="faq-grid" aria-label="Frequently Asked Questions">
       <article class="faq-card">
         <h2>
-          <span class="lang-en">Apple (iOS) Cloud Sync Status</span>
-          <span class="lang-zh">苹果（iOS）端是否支持云同步？</span>
+          <span class="lang-en">iCloud Sync &amp; Cloud Sync</span>
+          <span class="lang-zh">iCloud 同步与云同步说明</span>
         </h2>
         <p class="lang-en">
-          <strong>Cloud Sync is not currently supported on Apple (iOS) devices.</strong> Your reminders, calendars, countdowns, and settings remain stored locally on your device. To transfer data between devices, use <strong>Local Network Sync</strong> over the same Wi-Fi or export/import a JSON backup.
+          On signed Apple builds carrying the CloudKit entitlement, you can enable <strong>iCloud Sync</strong> to sync data and optional attachments through your own private iCloud database. Unsigned/sideloaded builds disable CloudKit automatically. On Android and Web (and supported regions), optional HTTPS self-hosted/PocketBase sync is available, or you can use <strong>Local Network Sync</strong> anywhere.
         </p>
         <p class="lang-zh">
-          <strong>目前苹果（iOS）端暂不支持云同步功能。</strong>你的提醒、日历、倒数日及设置默认仅保存在设备本地。如需在多设备间同步或迁移数据，请使用同一 Wi-Fi 下的<strong>局域网直连同步</strong>或手动 JSON 备份恢复。
+          在具备 CloudKit 签名的苹果版本中，可开启 <strong>iCloud 同步</strong>，通过你的个人私有 iCloud 数据库同步数据与可选附件（未签名/侧载版本会自动禁用）。在 Android、Web 及受支持地区，可使用可选 HTTPS 自托管/PocketBase 同步，或随时使用全平台<strong>局域网直连同步</strong>。
         </p>
       </article>
 
@@ -662,14 +662,14 @@
 
       <article class="faq-card">
         <h2>
-          <span class="lang-en">Notifications &amp; Calendar Feeds</span>
-          <span class="lang-zh">通知提醒与 .ics 日历订阅</span>
+          <span class="lang-en">Notifications, Alarms &amp; Apple Permissions</span>
+          <span class="lang-zh">通知提醒、闹钟与系统权限</span>
         </h2>
         <p class="lang-en">
-          For timely alerts, make sure Notifications (and Alarms &amp; Reminders on Android) are enabled in system settings. In the Calendar drawer, you can subscribe to any valid <code>https://</code> or <code>webcal://</code> <code>.ics</code> feed or enable built-in public holiday calendars.
+          For timely alerts, allow Notifications (and Alarms / AlarmKit for urgent reminders on Apple devices, or Exact Alarms on Android). Optional access to Apple Calendar, Apple Reminders, Contacts, Location, Camera, and saving to Photo Library can be toggled anytime in system settings. In the Calendar drawer, you can subscribe to any valid <code>https://</code> or <code>webcal://</code> <code>.ics</code> feed or enable built-in public holiday calendars.
         </p>
         <p class="lang-zh">
-          为确保准时提醒，请在系统设置中允许通知（Android 紧急提醒需开启精确闹钟权限）。在日历抽屉中可添加 <code>https://</code> 或 <code>webcal://</code> 格式的 <code>.ics</code> 订阅链接，或开启公共节假日日历。
+          为确保准时提醒，请在系统设置中允许通知（苹果端紧急提醒可启用 AlarmKit 闹钟权限，Android 端需开启精确闹钟权限）。Apple 日历、提醒事项、通讯录、位置、相机以及保存至照片图库等均为可选权限，可随时在系统设置中管理。在日历抽屉中可添加 <code>https://</code> 或 <code>webcal://</code> 格式的 <code>.ics</code> 订阅链接，或开启公共节假日日历。
         </p>
       </article>
     </section>
@@ -680,10 +680,10 @@
         <span class="lang-zh">联系开发者</span>
       </h2>
       <p class="lang-en">
-        When emailing support, please include your device model, OS version (iOS / Android), Chrono app version, and a brief description of the issue so we can help quickly.
+        When emailing support, please include your device model, OS version (iOS / iPadOS / macOS / watchOS / Android), Chrono app version, and a brief description of the issue so we can help quickly.
       </p>
       <p class="lang-zh">
-        发送支持邮件时，建议附带你的设备型号、系统版本（iOS / Android）、Chrono 应用版本号以及问题简述，以便我们更快定位与解决。
+        发送支持邮件时，建议附带你的设备型号、系统版本（iOS / iPadOS / macOS / watchOS / Android）、Chrono 应用版本号以及问题简述，以便我们更快定位与解决。
       </p>
       <p>
         <strong><span class="lang-en">Developer:</span><span class="lang-zh">开发者：</span></strong> Lingqi Mo &nbsp;·&nbsp;
